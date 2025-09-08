@@ -1,0 +1,56 @@
+# ---- Rails defaults ----
+/.bundle
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/tmp/pids/*
+!/tmp/pids/
+/tmp/pids/.keep
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+/public/assets
+/config/master.key
+/app/assets/builds/*
+!/app/assets/builds/.keep
+/.env*
+!/.env*.erb
+
+# ---- Additions ----
+
+# Node / JS
+/node_modules/
+/yarn-error.log
+/package-lock.json
+/pnpm-lock.yaml
+/bun.lockb
+
+# Ignore build outputs (if using esbuild, vite, or tailwind cli)
+/public/packs
+/public/builds
+/public/packs-test
+
+# Test / Coverage
+/coverage/
+/spec/examples.txt
+
+# Docker
+/docker-data
+*.pid
+
+# Redis dumps
+dump.rdb
+
+# Editor / OS junk
+*.swp
+*.swo
+*.DS_Store
+.idea/
+/.vscode/
+/*.iml
+
+# Vendor bundle (if vendored)
+/vendor/bundle
